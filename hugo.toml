@@ -16,7 +16,7 @@ style = "github-dark"
 
 [params]
   author = "Tzvi Friedman"
-  info = ["Software Engineer & Engineering Manager"]
+  info = ["Software Architect & Engineering Manager"]
   description = "Tzvi Friedman's personal website"
   keywords = "devops,software,web development,blog,developer,personal"
   avatarurl = "images/headshot_steve_friedman_circle_clear.png"
